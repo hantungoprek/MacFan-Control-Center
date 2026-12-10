@@ -1,0 +1,10 @@
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\main.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\main.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\MainWindow.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\MainWindow.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Dashboard\DashboardWidget.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\DashboardWidget.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanControl\FanControlWidget.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\FanControlWidget.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanCurve\FanCurveChartWidget.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\FanCurveChartWidget.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanCurve\FanCurveWidget.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\FanCurveWidget.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Sensors\SensorsWidget.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\SensorsWidget.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Profiles\ProfilesWidget.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\ProfilesWidget.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Settings\DiagnosticsWidget.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\DiagnosticsWidget.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\mocs_compilation_Release.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter.dir\Release\mocs_compilation_Release.obj

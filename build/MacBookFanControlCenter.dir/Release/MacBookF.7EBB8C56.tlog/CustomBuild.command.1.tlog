@@ -1,0 +1,28 @@
+^C:\USERS\HASIEF\MAC FAN CONTROL CENTER AI\BUILD\CMAKEFILES\869A896AF184F4F8CF383E3629DE3946\TIMESTAMP_(CONFIG).RULE
+setlocal
+cd "C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/MacBookFanControlCenter_autogen.dir/AutogenInfo.json" Release
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/MacBookFanControlCenter_autogen/timestamp_Release"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E cmake_transform_depfile "Visual Studio 17 2022" MSBuildAdditionalInputs "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/MacBookFanControlCenter_autogen/deps_Release" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/d/86e5e63b54a6751875cb11a986714bdbfb49c7ba41ff73d77c1732d485057540.AdditionalInputs"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\HASIEF\MAC FAN CONTROL CENTER AI\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/HASIEF/MAC FAN CONTROL CENTER AI" "-BC:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build" --check-stamp-file "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,6 @@
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Hardware\Common\MockHardwareBackend.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_hardware.dir\Release\MockHardwareBackend.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Hardware\Common\BackendFactory.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_hardware.dir\Release\BackendFactory.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Hardware\Windows\BootCamp\BootCampProbe.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_hardware.dir\Release\BootCampProbe.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Hardware\Windows\BootCamp\WindowsSmcBridgeClient.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_hardware.dir\Release\WindowsSmcBridgeClient.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Hardware\Windows\BootCamp\WindowsBootCampBackend.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_hardware.dir\Release\WindowsBootCampBackend.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_hardware_autogen\mocs_compilation_Release.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_hardware.dir\Release\mocs_compilation_Release.obj

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\CMakeFiles\7eb5208f2d14e696306d9d175c4e4ac6\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F705B644-04D7-3AC1-92DE-4D762E5EA5B9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

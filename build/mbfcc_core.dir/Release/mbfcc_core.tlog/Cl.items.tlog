@@ -1,0 +1,8 @@
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Core\Diagnostics\DiagnosticLogger.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\DiagnosticLogger.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Core\Sensors\SensorModel.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\SensorModel.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Core\FanEngine\FanModel.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\FanModel.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Core\FanCurve\FanCurveEngine.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\FanCurveEngine.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Core\Safety\SafetyController.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\SafetyController.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Core\Profiles\ProfileManager.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\ProfileManager.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Core\FanEngine\FanEngine.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\FanEngine.obj
+C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core_autogen\mocs_compilation_Release.cpp;C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_core.dir\Release\mocs_compilation_Release.obj

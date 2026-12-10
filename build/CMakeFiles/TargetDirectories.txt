@@ -1,0 +1,9 @@
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/mbfcc_core.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/mbfcc_hardware.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/MacBookFanControlCenter.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/mbfcc_diag.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/mbfcc_core_tests.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/mbfcc_integration_tests.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/CMakeFiles/ZERO_CHECK.dir

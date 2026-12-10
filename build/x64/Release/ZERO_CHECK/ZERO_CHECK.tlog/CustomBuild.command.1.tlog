@@ -1,0 +1,10 @@
+^C:\USERS\HASIEF\MAC FAN CONTROL CENTER AI\BUILD\CMAKEFILES\7EB5208F2D14E696306D9D175C4E4AC6\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/HASIEF/MAC FAN CONTROL CENTER AI" "-BC:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/MacBookFanControlCenter.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

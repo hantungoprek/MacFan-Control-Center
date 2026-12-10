@@ -1,0 +1,36 @@
+# CMake generated Testfile for 
+# Source directory: C:/Users/HASIEF/MAC FAN CONTROL CENTER AI
+# Build directory: C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+if(CTEST_CONFIGURATION_TYPE MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
+  add_test("CoreAndSafetyTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/Debug/mbfcc_core_tests.exe")
+  set_tests_properties("CoreAndSafetyTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;176;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
+  add_test("CoreAndSafetyTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/Release/mbfcc_core_tests.exe")
+  set_tests_properties("CoreAndSafetyTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;176;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
+  add_test("CoreAndSafetyTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/MinSizeRel/mbfcc_core_tests.exe")
+  set_tests_properties("CoreAndSafetyTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;176;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
+  add_test("CoreAndSafetyTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/RelWithDebInfo/mbfcc_core_tests.exe")
+  set_tests_properties("CoreAndSafetyTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;176;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+else()
+  add_test("CoreAndSafetyTests" NOT_AVAILABLE)
+endif()
+if(CTEST_CONFIGURATION_TYPE MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
+  add_test("FanEngineIntegrationTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/Debug/mbfcc_integration_tests.exe")
+  set_tests_properties("FanEngineIntegrationTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;187;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
+  add_test("FanEngineIntegrationTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/Release/mbfcc_integration_tests.exe")
+  set_tests_properties("FanEngineIntegrationTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;187;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
+  add_test("FanEngineIntegrationTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/MinSizeRel/mbfcc_integration_tests.exe")
+  set_tests_properties("FanEngineIntegrationTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;187;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+elseif(CTEST_CONFIGURATION_TYPE MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
+  add_test("FanEngineIntegrationTests" "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/build/RelWithDebInfo/mbfcc_integration_tests.exe")
+  set_tests_properties("FanEngineIntegrationTests" PROPERTIES  _BACKTRACE_TRIPLES "C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;187;add_test;C:/Users/HASIEF/MAC FAN CONTROL CENTER AI/CMakeLists.txt;0;")
+else()
+  add_test("FanEngineIntegrationTests" NOT_AVAILABLE)
+endif()

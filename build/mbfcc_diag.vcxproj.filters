@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\Services\DiagnosticsCli\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\CMakeFiles\035aa402e388b23d5e7b70b031e751b4\timestamp_(CONFIG).rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\timestamp_Debug" />
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\timestamp_Release" />
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\timestamp_MinSizeRel" />
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\mbfcc_diag_autogen\timestamp_RelWithDebInfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F705B644-04D7-3AC1-92DE-4D762E5EA5B9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1204D509-4E47-325D-B26C-0F6AA0116614}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

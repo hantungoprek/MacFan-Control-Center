@@ -1,0 +1,53 @@
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider    = %ManufacturerName%
+CatalogFile = MbfccSmcBridge.cat
+DriverVer   = 12/10/2026,0.1.0.0
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+MbfccSmcBridge.sys = 1,,
+
+[Manufacturer]
+%ManufacturerName% = Standard,NTamd64.10.0...16299
+
+[Standard.NTamd64.10.0...16299]
+%DeviceDesc% = MbfccSmcBridge_Device, Root\MbfccSmcBridge
+
+[MbfccSmcBridge_Device.NT]
+CopyFiles = Drivers_Dir
+
+[MbfccSmcBridge_Device.NT.HW]
+AddReg = MbfccSmcBridge_Security_AddReg
+
+[MbfccSmcBridge_Security_AddReg]
+HKR,,DeviceCharacteristics,0x10001,0x00000100
+HKR,,Security,,"D:P(A;;GA;;;SY)(A;;GA;;;BA)(A;;GR;;;WD)"
+
+[Drivers_Dir]
+MbfccSmcBridge.sys
+
+[MbfccSmcBridge_Device.NT.Services]
+AddService = MbfccSmcBridge, %SPSVCINST_ASSOCSERVICE%, MbfccSmcBridge_Service_Inst
+
+[MbfccSmcBridge_Service_Inst]
+DisplayName    = %ServiceDesc%
+ServiceType    = 1 ; SERVICE_KERNEL_DRIVER
+StartType      = 3 ; SERVICE_DEMAND_START
+ErrorControl   = 1 ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %13%\MbfccSmcBridge.sys
+
+[Strings]
+SPSVCINST_ASSOCSERVICE = 0x00000002
+ManufacturerName       = "MacBook Fan Control Center"
+DiskName               = "MacBook Fan Control Center Driver Disk"
+DeviceDesc             = "MacBook Fan Control Center Read-Only SMC Bridge"
+ServiceDesc            = "MacBook Fan Control Center Read-Only SMC Bridge Service"

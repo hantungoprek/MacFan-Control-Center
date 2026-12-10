@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\MainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Dashboard\DashboardWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanControl\FanControlWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanCurve\FanCurveChartWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanCurve\FanCurveWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Sensors\SensorsWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Profiles\ProfilesWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Settings\DiagnosticsWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\MainWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Dashboard\DashboardWidget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanControl\FanControlWidget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanCurve\FanCurveChartWidget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\FanCurve\FanCurveWidget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Sensors\SensorsWidget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Profiles\ProfilesWidget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\UI\Settings\DiagnosticsWidget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\CMakeFiles\869a896af184f4f8cf383e3629de3946\timestamp_(CONFIG).rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\timestamp_Debug" />
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\timestamp_Release" />
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\timestamp_MinSizeRel" />
+    <None Include="C:\Users\HASIEF\MAC FAN CONTROL CENTER AI\build\MacBookFanControlCenter_autogen\timestamp_RelWithDebInfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F705B644-04D7-3AC1-92DE-4D762E5EA5B9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{DC12048D-50CC-3E79-B0F9-960D8766AD44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1204D509-4E47-325D-B26C-0F6AA0116614}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
