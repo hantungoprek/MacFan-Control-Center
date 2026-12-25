@@ -8,6 +8,7 @@ namespace {
 
 constexpr uint32_t kKernelIndexSmc = 2;
 constexpr uint8_t kSmcCmdReadBytes = 5;
+constexpr uint8_t kSmcCmdWriteBytes = 6;
 constexpr uint8_t kSmcCmdReadKeyInfo = 9;
 
 struct SMCKeyData_vers_t {
@@ -119,12 +120,12 @@ void AppleSMCClient::close()
 #endif
 }
 
-std::optional<SmcValue> AppleSMCClient::readKey(const char* key4, QString* errorOut) const
+bool AppleSMCClient::readKeyInfo(const char* key4, uint32_t& outDataSize, QString& outDataType, QString* errorOut) const
 {
 #ifdef __APPLE__
     if (m_connection == 0 || !key4 || std::strlen(key4) != 4) {
         if (errorOut) *errorOut = QStringLiteral("SMC not open or invalid 4-char key.");
-        return std::nullopt;
+        return false;
     }
 
     SMCKeyData_t input{};
@@ -134,7 +135,7 @@ std::optional<SmcValue> AppleSMCClient::readKey(const char* key4, QString* error
     input.key = strToFourCC(key4);
     input.data8 = kSmcCmdReadKeyInfo;
 
-    kern_return_t kr = IOConnectCallStructMethod(
+    const kern_return_t kr = IOConnectCallStructMethod(
         static_cast<io_connect_t>(m_connection),
         kKernelIndexSmc,
         &input,
@@ -142,24 +143,45 @@ std::optional<SmcValue> AppleSMCClient::readKey(const char* key4, QString* error
         &output,
         &outputSize);
 
-    if (kr != kIOReturnSuccess) {
-        if (errorOut) *errorOut = QStringLiteral("SMC key info read failed.");
+    if (kr != kIOReturnSuccess || output.result != 0) {
+        if (errorOut) {
+            *errorOut = QStringLiteral("SMC key info read failed for '%1' (kr=0x%2, res=0x%3).")
+                            .arg(QString::fromLatin1(key4))
+                            .arg(static_cast<uint32_t>(kr), 0, 16)
+                            .arg(output.result, 0, 16);
+        }
+        return false;
+    }
+
+    outDataSize = output.keyInfo.dataSize;
+    outDataType = fourCCToStr(output.keyInfo.dataType);
+    return true;
+#else
+    Q_UNUSED(key4);
+    Q_UNUSED(outDataSize);
+    Q_UNUSED(outDataType);
+    if (errorOut) *errorOut = QStringLiteral("AppleSMC is only available on macOS.");
+    return false;
+#endif
+}
+
+std::optional<SmcValue> AppleSMCClient::readKey(const char* key4, QString* errorOut) const
+{
+#ifdef __APPLE__
+    SmcValue val;
+    if (!readKeyInfo(key4, val.dataSize, val.dataType, errorOut)) {
         return std::nullopt;
     }
 
-    SmcValue val;
-    val.dataSize = output.keyInfo.dataSize;
-    val.dataType = fourCCToStr(output.keyInfo.dataType);
-
-    std::memset(&input, 0, sizeof(input));
-    std::memset(&output, 0, sizeof(output));
-    outputSize = sizeof(SMCKeyData_t);
+    SMCKeyData_t input{};
+    SMCKeyData_t output{};
+    size_t outputSize = sizeof(SMCKeyData_t);
 
     input.key = strToFourCC(key4);
     input.keyInfo.dataSize = val.dataSize;
     input.data8 = kSmcCmdReadBytes;
 
-    kr = IOConnectCallStructMethod(
+    const kern_return_t kr = IOConnectCallStructMethod(
         static_cast<io_connect_t>(m_connection),
         kKernelIndexSmc,
         &input,
@@ -167,8 +189,13 @@ std::optional<SmcValue> AppleSMCClient::readKey(const char* key4, QString* error
         &output,
         &outputSize);
 
-    if (kr != kIOReturnSuccess) {
-        if (errorOut) *errorOut = QStringLiteral("SMC byte read failed.");
+    if (kr != kIOReturnSuccess || output.result != 0) {
+        if (errorOut) {
+            *errorOut = QStringLiteral("SMC byte read failed for '%1' (kr=0x%2, res=0x%3).")
+                            .arg(QString::fromLatin1(key4))
+                            .arg(static_cast<uint32_t>(kr), 0, 16)
+                            .arg(output.result, 0, 16);
+        }
         return std::nullopt;
     }
 
@@ -219,6 +246,122 @@ std::optional<int> AppleSMCClient::readUInt8(const char* key4, QString* errorOut
         return std::nullopt;
     }
     return static_cast<int>(val->bytes[0]);
+}
+
+std::optional<uint16_t> AppleSMCClient::readUInt16BE(const char* key4, QString* errorOut) const
+{
+    const auto val = readKey(key4, errorOut);
+    if (!val.has_value() || val->dataSize < 2) {
+        return std::nullopt;
+    }
+    return static_cast<uint16_t>((static_cast<uint16_t>(val->bytes[0]) << 8) |
+                                 static_cast<uint16_t>(val->bytes[1]));
+}
+
+bool AppleSMCClient::writeKey(const char* key4, const uint8_t* bytes, uint32_t dataSize, QString* errorOut)
+{
+#ifdef __APPLE__
+    if (!bytes || dataSize == 0 || dataSize > 32) {
+        if (errorOut) *errorOut = QStringLiteral("Invalid SMC write payload size.");
+        return false;
+    }
+
+    uint32_t actualSize = 0;
+    QString actualType;
+    if (!readKeyInfo(key4, actualSize, actualType, errorOut)) {
+        return false;
+    }
+    if (actualSize != dataSize) {
+        if (errorOut) {
+            *errorOut = QStringLiteral("SMC key '%1' expects %2 bytes, got %3.")
+                            .arg(QString::fromLatin1(key4))
+                            .arg(actualSize)
+                            .arg(dataSize);
+        }
+        return false;
+    }
+
+    SMCKeyData_t input{};
+    SMCKeyData_t output{};
+    size_t outputSize = sizeof(SMCKeyData_t);
+
+    input.key = strToFourCC(key4);
+    input.keyInfo.dataSize = dataSize;
+    input.data8 = kSmcCmdWriteBytes;
+    std::memcpy(input.bytes, bytes, dataSize);
+
+    const kern_return_t kr = IOConnectCallStructMethod(
+        static_cast<io_connect_t>(m_connection),
+        kKernelIndexSmc,
+        &input,
+        sizeof(SMCKeyData_t),
+        &output,
+        &outputSize);
+
+    if (kr != kIOReturnSuccess || output.result != 0) {
+        if (errorOut) {
+            *errorOut = QStringLiteral("SMC write failed for '%1' (kr=0x%2, res=0x%3). Root privileges may be required.")
+                            .arg(QString::fromLatin1(key4))
+                            .arg(static_cast<uint32_t>(kr), 0, 16)
+                            .arg(output.result, 0, 16);
+        }
+        return false;
+    }
+    return true;
+#else
+    Q_UNUSED(key4);
+    Q_UNUSED(bytes);
+    Q_UNUSED(dataSize);
+    if (errorOut) *errorOut = QStringLiteral("AppleSMC is only available on macOS.");
+    return false;
+#endif
+}
+
+bool AppleSMCClient::writeFanRpm(const char* key4, int rpm, QString* errorOut)
+{
+    if (rpm < 0) {
+        if (errorOut) *errorOut = QStringLiteral("Target RPM must be non-negative.");
+        return false;
+    }
+
+    uint32_t dataSize = 0;
+    QString dataType;
+    if (!readKeyInfo(key4, dataSize, dataType, errorOut)) {
+        return false;
+    }
+
+    if (dataType == QStringLiteral("fpe2") && dataSize == 2) {
+        const uint16_t encoded = static_cast<uint16_t>(rpm << 2);
+        const uint8_t payload[2] = {
+            static_cast<uint8_t>((encoded >> 8) & 0xFF),
+            static_cast<uint8_t>(encoded & 0xFF)
+        };
+        return writeKey(key4, payload, 2, errorOut);
+    }
+
+    if (dataType == QStringLiteral("flt ") && dataSize == 4) {
+        const float f = static_cast<float>(rpm);
+        uint8_t payload[4] = {};
+        std::memcpy(payload, &f, sizeof(float));
+        return writeKey(key4, payload, 4, errorOut);
+    }
+
+    if (errorOut) {
+        *errorOut = QStringLiteral("Unsupported SMC fan RPM type '%1' (size %2) for key '%3'.")
+                        .arg(dataType)
+                        .arg(dataSize)
+                        .arg(QString::fromLatin1(key4));
+    }
+    return false;
+}
+
+bool AppleSMCClient::writeUInt16BE(const char* key4, uint16_t value, QString* errorOut)
+{
+    const uint8_t payload[2] = {
+        static_cast<uint8_t>((value >> 8) & 0xFF),
+        static_cast<uint8_t>(value & 0xFF)
+    };
+    return writeKey(key4, payload, 2, errorOut);
 }
 
 } // namespace mbfcc::hardware

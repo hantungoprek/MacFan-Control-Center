@@ -145,6 +145,14 @@ if(WIN32)
     set_target_properties(MacBookFanControlCenter PROPERTIES
         WIN32_EXECUTABLE TRUE
     )
+elseif(APPLE)
+    set_target_properties(MacBookFanControlCenter PROPERTIES
+        MACOSX_BUNDLE TRUE
+        MACOSX_BUNDLE_BUNDLE_NAME "MacBook Fan Control Center"
+        MACOSX_BUNDLE_GUI_IDENTIFIER "com.mbfcc.MacBookFanControlCenter"
+        MACOSX_BUNDLE_BUNDLE_VERSION "${PROJECT_VERSION}"
+        MACOSX_BUNDLE_SHORT_VERSION_STRING "${PROJECT_VERSION}"
+    )
 endif()
 
 # ---------------------------------------------------------------------------

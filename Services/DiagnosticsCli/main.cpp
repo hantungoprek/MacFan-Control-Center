@@ -16,7 +16,11 @@ int main(int argc, char* argv[])
     parser.addVersionOption();
 
     QCommandLineOption mockOpt(QStringLiteral("mock"), QStringLiteral("Use simulated MacBookPro14,3 hardware backend"));
+    QCommandLineOption setFanOpt(QStringLiteral("set-fan"), QStringLiteral("Test manual fan control: --set-fan <index>:<rpm>"), QStringLiteral("spec"));
+    QCommandLineOption restoreOpt(QStringLiteral("restore-auto"), QStringLiteral("Restore all fans to System Automatic control"));
     parser.addOption(mockOpt);
+    parser.addOption(setFanOpt);
+    parser.addOption(restoreOpt);
     parser.process(app);
 
     const bool useMock = parser.isSet(mockOpt);
@@ -42,8 +46,12 @@ int main(int argc, char* argv[])
     out << "Validation Status : " << caps.validationStatus << Qt::endl;
 
     QVector<mbfcc::core::SensorReading> sensors;
-    if (backend->readSensors(sensors) && !sensors.isEmpty()) {
+    QString sensorErr;
+    if (backend->readSensors(sensors, &sensorErr) && !sensors.isEmpty()) {
         out << Qt::endl << "--- Sensors ---" << Qt::endl;
+        if (!sensorErr.isEmpty()) {
+            out << "  (Read Note: " << sensorErr << ")" << Qt::endl;
+        }
         for (const auto& s : sensors) {
             out << QStringLiteral("  [%1] %2 : %3 C (%4)")
                        .arg(s.id, s.name)
@@ -64,6 +72,28 @@ int main(int argc, char* argv[])
                        .arg(f.maxRpm)
                        .arg(f.targetRpm)
                 << Qt::endl;
+        }
+    }
+
+    if (parser.isSet(setFanOpt)) {
+        const QStringList parts = parser.value(setFanOpt).split(QLatin1Char(':'));
+        if (parts.size() == 2) {
+            bool idxOk = false, rpmOk = false;
+            const int fanIdx = parts[0].toInt(&idxOk);
+            const int rpm = parts[1].toInt(&rpmOk);
+            QString ctrlErr;
+            if (idxOk && rpmOk && backend->setFanTargetRpm(fanIdx, rpm, &ctrlErr)) {
+                out << Qt::endl << "Set fan " << fanIdx << " target to " << rpm << " RPM: OK" << Qt::endl;
+            } else {
+                out << Qt::endl << "Set fan FAILED: " << ctrlErr << Qt::endl;
+            }
+        }
+    } else if (parser.isSet(restoreOpt)) {
+        QString ctrlErr;
+        if (backend->restoreSystemAuto(-1, &ctrlErr)) {
+            out << Qt::endl << "Restore System Auto: OK" << Qt::endl;
+        } else {
+            out << Qt::endl << "Restore System Auto FAILED: " << ctrlErr << Qt::endl;
         }
     }
 

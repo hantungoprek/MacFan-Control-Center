@@ -1,0 +1,51 @@
+Start testing: Dec 25 21:14 WIB
+----------------------------------------------------------
+1/2 Testing: CoreAndSafetyTests
+1/2 Test: CoreAndSafetyTests
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_tests"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos
+"CoreAndSafetyTests" start time: Dec 25 21:14 WIB
+Output:
+----------------------------------------------------------
+********* Start testing of TestCoreAndSafety *********
+Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 15.0.0 (clang-1500.3.9.4)), macos 13.7
+PASS   : TestCoreAndSafety::initTestCase()
+PASS   : TestCoreAndSafety::testSensorValidation()
+PASS   : TestCoreAndSafety::testSafetyClampingRampAndCriticalOverride()
+PASS   : TestCoreAndSafety::testFanCurveInterpolationAndHysteresis()
+PASS   : TestCoreAndSafety::testProfilePersistenceAndValidation()
+PASS   : TestCoreAndSafety::cleanupTestCase()
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 5ms
+********* Finished testing of TestCoreAndSafety *********
+<end of output>
+Test time =   0.49 sec
+----------------------------------------------------------
+Test Passed.
+"CoreAndSafetyTests" end time: Dec 25 21:14 WIB
+"CoreAndSafetyTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: FanEngineIntegrationTests
+2/2 Test: FanEngineIntegrationTests
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_integration_tests"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos
+"FanEngineIntegrationTests" start time: Dec 25 21:14 WIB
+Output:
+----------------------------------------------------------
+********* Start testing of TestFanEngineIntegration *********
+Config: Using QtTest library 6.8.3, Qt 6.8.3 (x86_64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 15.0.0 (clang-1500.3.9.4)), macos 13.7
+PASS   : TestFanEngineIntegration::initTestCase()
+PASS   : TestFanEngineIntegration::testReadOnlyBackendBlocksManualControl()
+PASS   : TestFanEngineIntegration::testCriticalOverrideAndWatchdogRecovery()
+PASS   : TestFanEngineIntegration::cleanupTestCase()
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 4ms
+********* Finished testing of TestFanEngineIntegration *********
+<end of output>
+Test time =   0.49 sec
+----------------------------------------------------------
+Test Passed.
+"FanEngineIntegrationTests" end time: Dec 25 21:14 WIB
+"FanEngineIntegrationTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 25 21:14 WIB

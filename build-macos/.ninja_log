@@ -1,0 +1,103 @@
+# ninja log v7
+9	2315	1798207601585229013	mbfcc_core_autogen/timestamp	b828805d83117ffe
+9	2315	1798207601585229013	mbfcc_core_autogen/mocs_compilation.cpp	b828805d83117ffe
+9	2315	1798207601585229013	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_autogen/timestamp	b828805d83117ffe
+9	2315	1798207601585229013	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_autogen/mocs_compilation.cpp	b828805d83117ffe
+2322	5146	1798207601628850049	CMakeFiles/mbfcc_core.dir/Core/FanEngine/FanModel.cpp.o	d5f9b8789a31bbea
+2322	5430	1798207601629329478	CMakeFiles/mbfcc_core.dir/Core/Safety/SafetyController.cpp.o	75fa144fc206958
+2322	5498	1798207601628615646	CMakeFiles/mbfcc_core.dir/Core/Sensors/SensorModel.cpp.o	6de91a229cf4b6d0
+2322	5787	1798207601629080531	CMakeFiles/mbfcc_core.dir/Core/FanCurve/FanCurveEngine.cpp.o	e0e6c573bbbc6fef
+2321	5795	1798207601628366538	CMakeFiles/mbfcc_core.dir/Core/Diagnostics/DiagnosticLogger.cpp.o	52d23174a69a2cdc
+2321	5857	1798207601627988002	CMakeFiles/mbfcc_core.dir/mbfcc_core_autogen/mocs_compilation.cpp.o	cdbedb1b270916bd
+2323	6510	1798207601630063581	CMakeFiles/mbfcc_core.dir/Core/FanEngine/FanEngine.cpp.o	be89da9a1e19e13c
+2323	7015	1798207601629667898	CMakeFiles/mbfcc_core.dir/Core/Profiles/ProfileManager.cpp.o	776088b02b5ae358
+7015	9255	1798207606322413420	libmbfcc_core.a	1fb4967ebff4b1b
+9256	9427	1798207608706629343	mbfcc_hardware_autogen/timestamp	fccea66c8c539f2
+9256	9427	1798207608706629343	mbfcc_hardware_autogen/mocs_compilation.cpp	fccea66c8c539f2
+9256	9427	1798207608706629343	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_hardware_autogen/timestamp	fccea66c8c539f2
+9256	9427	1798207608706629343	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_hardware_autogen/mocs_compilation.cpp	fccea66c8c539f2
+9427	9533	1798207608733927565	CMakeFiles/mbfcc_hardware.dir/mbfcc_hardware_autogen/mocs_compilation.cpp.o	280ba3e315259bbb
+9428	10965	1798207608735005003	CMakeFiles/mbfcc_hardware.dir/Hardware/macOS/AppleSMC/AppleSMCClient.cpp.o	6e0e93df57710c21
+9428	11293	1798207608734701073	CMakeFiles/mbfcc_hardware.dir/Hardware/Common/BackendFactory.cpp.o	22474d80afefbe31
+9428	11806	1798207608735357490	CMakeFiles/mbfcc_hardware.dir/Hardware/macOS/IOKit/MacOSHardwareBackend.cpp.o	173e49ef239dbfce
+9427	11821	1798207608734365030	CMakeFiles/mbfcc_hardware.dir/Hardware/Common/MockHardwareBackend.cpp.o	a61111b79ca6f3ef
+11822	11927	1798207611128477690	libmbfcc_hardware.a	7018513f1cfdb736
+11928	12132	1798207611396118026	mbfcc_diag_autogen/timestamp	1b770efded345d95
+11928	12132	1798207611396118026	mbfcc_diag_autogen/mocs_compilation.cpp	1b770efded345d95
+11928	12132	1798207611396118026	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_diag_autogen/timestamp	1b770efded345d95
+11928	12132	1798207611396118026	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_diag_autogen/mocs_compilation.cpp	1b770efded345d95
+12133	12278	1798207611439666123	CMakeFiles/mbfcc_diag.dir/mbfcc_diag_autogen/mocs_compilation.cpp.o	c716c92a6aa74957
+11928	15384	1798207614553850741	mbfcc_core_tests_autogen/timestamp	68754c1f0575b9fb
+11928	15384	1798207614553850741	mbfcc_core_tests_autogen/mocs_compilation.cpp	68754c1f0575b9fb
+11928	15384	1798207614553850741	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_tests_autogen/timestamp	68754c1f0575b9fb
+11928	15384	1798207614553850741	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_tests_autogen/mocs_compilation.cpp	68754c1f0575b9fb
+11929	15529	1798207614706644944	mbfcc_integration_tests_autogen/timestamp	d06c3091d29be7e
+11929	15529	1798207614706644944	mbfcc_integration_tests_autogen/mocs_compilation.cpp	d06c3091d29be7e
+11929	15529	1798207614706644944	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_integration_tests_autogen/timestamp	d06c3091d29be7e
+11929	15529	1798207614706644944	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_integration_tests_autogen/mocs_compilation.cpp	d06c3091d29be7e
+15389	15602	1798207614696394880	CMakeFiles/mbfcc_core_tests.dir/mbfcc_core_tests_autogen/mocs_compilation.cpp.o	49f6129081dab976
+15531	15743	1798207614837902766	CMakeFiles/mbfcc_integration_tests.dir/mbfcc_integration_tests_autogen/mocs_compilation.cpp.o	f26e8e6e7be514ac
+11927	16274	1798207615533455852	MacBookFanControlCenter_autogen/timestamp	397a69774374cd60
+11927	16274	1798207615533455852	MacBookFanControlCenter_autogen/mocs_compilation.cpp	397a69774374cd60
+11927	16274	1798207615533455852	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/MacBookFanControlCenter_autogen/timestamp	397a69774374cd60
+11927	16274	1798207615533455852	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/MacBookFanControlCenter_autogen/mocs_compilation.cpp	397a69774374cd60
+12133	17804	1798207611440172786	CMakeFiles/mbfcc_diag.dir/Services/DiagnosticsCli/main.cpp.o	b8ec57c92c449148
+16279	22375	1798207615585949651	CMakeFiles/MacBookFanControlCenter.dir/UI/FanControl/FanControlWidget.cpp.o	7ac2aab9c24a6a99
+16275	22377	1798207615582416074	CMakeFiles/MacBookFanControlCenter.dir/UI/main.cpp.o	7901ff21a2cf6f33
+16277	22549	1798207615584145044	CMakeFiles/MacBookFanControlCenter.dir/UI/Dashboard/DashboardWidget.cpp.o	2e81d9abe927da77
+16276	22909	1798207615583291618	CMakeFiles/MacBookFanControlCenter.dir/UI/MainWindow.cpp.o	187444c3452d2462
+16275	23168	1798207615581795659	CMakeFiles/MacBookFanControlCenter.dir/MacBookFanControlCenter_autogen/mocs_compilation.cpp.o	1743dd271094658e
+23169	23386	1798207622475666908	mbfcc_diag	f2bcd78ac9cda856
+17805	23555	1798207617111639302	CMakeFiles/MacBookFanControlCenter.dir/UI/FanCurve/FanCurveChartWidget.cpp.o	7fc2cb04a8318dec
+15533	24006	1798207614840475976	CMakeFiles/mbfcc_integration_tests.dir/Tests/Integration/TestFanEngineIntegration.cpp.o	19fce9ee27d974b5
+15391	24487	1798207614698454430	CMakeFiles/mbfcc_core_tests.dir/Tests/Core/TestCoreAndSafety.cpp.o	5cb07da6e26c3f16
+24007	24660	1798207623314337321	mbfcc_integration_tests	c32609b781c55ae4
+24488	24995	1798207623794616563	mbfcc_core_tests	314408bae31c4215
+22378	26514	1798207621684780226	CMakeFiles/MacBookFanControlCenter.dir/UI/Sensors/SensorsWidget.cpp.o	535607fd532ca715
+22549	26731	1798207621856291529	CMakeFiles/MacBookFanControlCenter.dir/UI/Profiles/ProfilesWidget.cpp.o	4e1bef9a77f24f4e
+22375	26871	1798207621682219032	CMakeFiles/MacBookFanControlCenter.dir/UI/FanCurve/FanCurveWidget.cpp.o	80b055947b5d95bd
+22909	27337	1798207622216077041	CMakeFiles/MacBookFanControlCenter.dir/UI/Settings/DiagnosticsWidget.cpp.o	d99bdab25e5b5b24
+27338	27743	1798207626644450885	MacBookFanControlCenter	dac8e6c086f26953
+28	169	1798207705332254503	mbfcc_core_autogen/timestamp	b828805d83117ffe
+28	169	1798207705332254503	mbfcc_core_autogen/mocs_compilation.cpp	b828805d83117ffe
+28	169	1798207705332254503	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_autogen/timestamp	b828805d83117ffe
+28	169	1798207705332254503	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_autogen/mocs_compilation.cpp	b828805d83117ffe
+170	274	1798207705474141128	mbfcc_hardware_autogen/timestamp	fccea66c8c539f2
+170	274	1798207705474141128	mbfcc_hardware_autogen/mocs_compilation.cpp	fccea66c8c539f2
+170	274	1798207705474141128	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_hardware_autogen/timestamp	fccea66c8c539f2
+170	274	1798207705474141128	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_hardware_autogen/mocs_compilation.cpp	fccea66c8c539f2
+275	447	1798207705579187153	MacBookFanControlCenter_autogen/timestamp	397a69774374cd60
+275	447	1798207705579187153	MacBookFanControlCenter_autogen/mocs_compilation.cpp	397a69774374cd60
+275	447	1798207705579187153	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/MacBookFanControlCenter_autogen/timestamp	397a69774374cd60
+275	447	1798207705579187153	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/MacBookFanControlCenter_autogen/mocs_compilation.cpp	397a69774374cd60
+448	902	1798207705752446274	MacBookFanControlCenter.app/Contents/MacOS/MacBookFanControlCenter	83bb0a97572e509c
+34	115	1798208063372307131	mbfcc_hardware_autogen/timestamp	fccea66c8c539f2
+34	115	1798208063372307131	mbfcc_hardware_autogen/mocs_compilation.cpp	fccea66c8c539f2
+34	115	1798208063372307131	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_hardware_autogen/timestamp	fccea66c8c539f2
+34	115	1798208063372307131	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_hardware_autogen/mocs_compilation.cpp	fccea66c8c539f2
+116	1502	1798208063453666133	CMakeFiles/mbfcc_hardware.dir/Hardware/macOS/AppleSMC/AppleSMCClient.cpp.o	6e0e93df57710c21
+115	1710	1798208063453078421	CMakeFiles/mbfcc_hardware.dir/Hardware/Common/BackendFactory.cpp.o	22474d80afefbe31
+116	2270	1798208063454156883	CMakeFiles/mbfcc_hardware.dir/Hardware/macOS/IOKit/MacOSHardwareBackend.cpp.o	173e49ef239dbfce
+2270	2364	1798208065607895512	libmbfcc_hardware.a	7018513f1cfdb736
+2365	2471	1798208065702648385	mbfcc_diag_autogen/timestamp	1b770efded345d95
+2365	2471	1798208065702648385	mbfcc_diag_autogen/mocs_compilation.cpp	1b770efded345d95
+2365	2471	1798208065702648385	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_diag_autogen/timestamp	1b770efded345d95
+2365	2471	1798208065702648385	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_diag_autogen/mocs_compilation.cpp	1b770efded345d95
+2365	2499	1798208065703103889	mbfcc_core_tests_autogen/timestamp	68754c1f0575b9fb
+2365	2499	1798208065703103889	mbfcc_core_tests_autogen/mocs_compilation.cpp	68754c1f0575b9fb
+2365	2499	1798208065703103889	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_tests_autogen/timestamp	68754c1f0575b9fb
+2365	2499	1798208065703103889	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_core_tests_autogen/mocs_compilation.cpp	68754c1f0575b9fb
+2365	2503	1798208065703350658	mbfcc_integration_tests_autogen/timestamp	d06c3091d29be7e
+2365	2503	1798208065703350658	mbfcc_integration_tests_autogen/mocs_compilation.cpp	d06c3091d29be7e
+2365	2503	1798208065703350658	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_integration_tests_autogen/timestamp	d06c3091d29be7e
+2365	2503	1798208065703350658	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/mbfcc_integration_tests_autogen/mocs_compilation.cpp	d06c3091d29be7e
+2471	2634	1798208065809154948	mbfcc_diag	f2bcd78ac9cda856
+2366	2834	1798208065703986031	MacBookFanControlCenter.app/Contents/MacOS/MacBookFanControlCenter	83bb0a97572e509c
+2500	2872	1798208065838015156	mbfcc_core_tests	314408bae31c4215
+2504	2879	1798208065841591035	mbfcc_integration_tests	c32609b781c55ae4
+26	190	1798208244843151629	MacBookFanControlCenter_autogen/timestamp	397a69774374cd60
+26	190	1798208244843151629	MacBookFanControlCenter_autogen/mocs_compilation.cpp	397a69774374cd60
+26	190	1798208244843151629	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/MacBookFanControlCenter_autogen/timestamp	397a69774374cd60
+26	190	1798208244843151629	/Users/hantungoprek/PROJECT APP PLUS AI/MAC FAN CONTROL CENTER AI/build-macos/MacBookFanControlCenter_autogen/mocs_compilation.cpp	397a69774374cd60
+190	2284	1798208245007505425	CMakeFiles/MacBookFanControlCenter.dir/UI/main.cpp.o	7901ff21a2cf6f33
+2284	2602	1798208247101043442	MacBookFanControlCenter.app/Contents/MacOS/MacBookFanControlCenter	83bb0a97572e509c

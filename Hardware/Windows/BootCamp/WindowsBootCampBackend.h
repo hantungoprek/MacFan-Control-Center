@@ -29,6 +29,8 @@ private:
     BootCampSystemInfo m_systemInfo;
     WindowsSmcBridgeClient m_bridge;
     QString m_bridgeOpenError;
+    QString m_fanCountError;
+    QString m_diagProbeSummary;
     std::optional<BridgeInfo> m_bridgeInfo;
     int m_fanCount = 0;
 };

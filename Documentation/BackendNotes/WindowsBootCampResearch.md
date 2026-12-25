@@ -28,3 +28,13 @@
 1. **Read-Only Kernel Bridge (KMDF):** Implement a minimal signed Windows KMDF driver (`Services/Windows/FanControlService/` or `SmcBridgeDriver`) that safely synchronizes with the AppleSMC I/O/MMIO protocol and exposes a **read-only IOCTL** first (`IOCTL_MBFCC_READ_SMC_KEY`).
 2. **Validation Phase:** Verify stable reading of `FNum`, `F0Ac`, `F0Mn`, `F0Mx`, `F1Ac`, `F1Mn`, `F1Mx`, and temperature keys (`TC0P`, `TG0P`, etc.) on `MacBookPro14,3`.
 3. **Controlled Write Gate:** Only after read stability and `restoreSystemAuto` (`FS! `) are proven on real hardware should write IOCTLs be enabled behind explicit model-allowlist checks.
+
+## 4. Validated Read-Only Results (`MbfccSmcBridge.sys` v0.2.1.0 / Proto v11)
+
+- **Transport:** Root-enumerated KMDF driver (`Root\MbfccSmcBridge`) using direct AppleSMC LPC PIO command `0x10` (`SMC_CMD_READ_BYTES`) on I/O base `0x0300`.
+- **Note on `0x13` (`APPLESMC_GET_KEY_TYPE_CMD`):** Rejected on this `MacBookPro14,3` over PIO; direct `0x10` reads with explicit byte size succeeded cleanly.
+- **Note on `METHOD_BUFFERED`:** Request struct must be copied to stack before zeroing the aliased response buffer.
+- **Live Key Probe:** `FNum = 2`, `#KEY = 0x038F` (911 keys), index `0 = "#KEY"`.
+- **Live Sensors Verified (12/13):** `TC0P` (52.4 C), `TC0E` (67.7 C), `TC0F` (70.4 C), `TC1C`-`TC4C` (56.0-57.0 C), `TG0P` (49.7 C), `TG0D` (54.3 C), `TB0T` (33.2 C), `Ts0P` (30.9 C), `TPCD` (41.0 C). `Tm0P` returned `0x84` (unavailable on this model).
+- **Live Fans Verified:** `fan0` = 2162–3694 RPM (`2160`–`5927`), `fan1` = 2004–3429 RPM (`2000`–`5489`).
+- **Write Control Status (Milestone 5 — `MbfccSmcBridge.sys` v0.2.2.0 / Proto v12):** **Verified on `MacBookPro14,3`.** Both Left Fan and Right Fan respond to manual RPM targets and restore cleanly to System Auto via `FS! = 0x0000` (including kernel-level `MbfccEvtFileCleanup` recovery on exit/crash). Kernel strictly allowlists `FS! `, `F0Tg`, and `F1Tg` and enforces hardware `[minRpm, maxRpm]` bounds.
