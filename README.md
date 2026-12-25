@@ -60,10 +60,10 @@ powershell -ExecutionPolicy Bypass -File "Packaging\Windows\package_portable.ps1
 ```bash
 chmod +x Packaging/macOS/build_dmg.sh
 ./Packaging/macOS/build_dmg.sh
+```
 
 ## Catatan Pengembangan
 100 persen dibuat pakai AI, tidak 100 persen sempurna, banyak revisinya ini.
-```
 
 ## License
 
